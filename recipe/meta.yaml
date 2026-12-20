@@ -1,5 +1,5 @@
 {% set name = "skidl" %}
-{% set version = "3.0.0" %}
+{% set version = "3.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 265f2b188a87c4e7190a46e08ac76e8e010b00232aef5093f5d801e062885b0e
+  sha256: c1db37b035e6d62128385f65444d824a44f80cc7eab601c674e660c8996509a4
 
 build:
   noarch: python
